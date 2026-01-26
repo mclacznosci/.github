@@ -19,7 +19,3 @@ Mikołaj Majewski (2Ec),
 Tomek Dorynek (4Ib),
 Janek Jędrzejczyk (4Ib),
 Józef Jędrzejczyk (2Eb)
-
-# Kontakt
-
-`jszczepa42@uczen.tl.krakow.pl`
