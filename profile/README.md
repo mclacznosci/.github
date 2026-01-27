@@ -18,4 +18,5 @@ Michał Jendrzejczyk (4Ib)
 Mikołaj Majewski (2Ec),
 Tomek Dorynek (4Ib),
 Janek Jędrzejczyk (4Ib),
-Józef Jędrzejczyk (2Eb)
+Józef Jędrzejczyk (2Eb),
+Remigiusz Stawarz (4Ib)
