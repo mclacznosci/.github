@@ -34,7 +34,7 @@ Bardzo dziękujemy wszystkim, który włożyli swój czas w budowę lobby serwer
 **Michał Jendrzejczyk (4Ib)**,
 **Tomek Dorynek (4Ib)**,
 Jakub Szczepa (4Ib),
-Józef Jędrzejczyk (4Ib),
+Józef Jędrzejczyk (2Eb),
 Janek Jędrzejczyk (4Ib),
 Mikołaj Majewski (2Ec),
 Remigiusz Stawarz (4Ib),
